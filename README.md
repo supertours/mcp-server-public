@@ -127,7 +127,7 @@ names to IDs and then `search_tours` with the right filters.
 - Tools reference: <https://mcp.supertours.ru/tools>
 - OAuth discovery (RFC 9728): <https://mcp.supertours.ru/.well-known/oauth-protected-resource>
 - Privacy policy: <https://supertours.ru/ru/documents/policy.pdf>
-- Contact: taktilidu@gmail.com
+- Contact: inbox@supertours.ru
 
 ## License
 

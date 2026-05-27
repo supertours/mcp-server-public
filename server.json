@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ru.supertours/tours",
   "title": "SuperTours.ru Tour Search",
-  "description": "Search tours and excursions in Russia and abroad on supertours.ru — by destination, category, price range, duration, time of day, activity level, and user ratings. Seven anonymous read-only tools (search_tours, get_tour, get_trending_tours, get_tour_reviews, list_tour_categories, list_regions, list_settlements).",
+  "description": "Search tours and excursions on supertours.ru by destination, price, duration, and rating.",
   "version": "1.0.0",
   "repository": {
     "url": "https://github.com/supertours/mcp-server-public",

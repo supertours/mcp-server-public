@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "supertours": {
+      "url": "https://mcp.supertours.ru/sse",
+      "type": "sse"
+    }
+  }
+}

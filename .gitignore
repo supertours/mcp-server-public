@@ -1,0 +1,6 @@
+# Ed25519 private key for Official MCP Registry — never commit
+*.pem
+*.key
+
+# Internal Stage 4 checklist — contains private key hex, do NOT publish
+STAGE_4_INSTRUCTIONS.md

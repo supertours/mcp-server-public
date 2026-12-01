@@ -3,7 +3,15 @@
   "name": "ru.supertours/tours",
   "title": "SuperTours.ru Tour Search",
   "description": "Search tours and excursions on supertours.ru by destination, price, duration, and rating.",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "websiteUrl": "https://mcp.supertours.ru/",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/supertours/mcp-server-public/main/logo-400.png",
+      "mimeType": "image/png",
+      "sizes": ["400x400"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/supertours/mcp-server-public",
     "source": "github"
